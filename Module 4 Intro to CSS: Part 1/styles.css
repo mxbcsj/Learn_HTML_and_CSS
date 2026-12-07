@@ -1,0 +1,14 @@
+.main {
+    margin-top: 100px;
+}
+
+.search-input {
+    width: 300px;
+    display: block;
+}
+ 
+.logo-img {
+    margin-top: 20px;
+    display: block;
+    width: 300px;
+}
